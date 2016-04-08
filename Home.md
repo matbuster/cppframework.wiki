@@ -2,7 +2,7 @@
 
 This project is only for my personnal usage. There is some tools I developped for custom project. You will find some class for inifile, logfile, textfile, RS communication, TCP ... I will continue to add more features and any comment are welcome.
 
-The target are windows and Unix. For the windows solution:
+The target are windows and Unix.
 - Windows: build on windows 7 64 bits with visual studio 2010 
 - Unix: using netbeans and makefile g++
 
